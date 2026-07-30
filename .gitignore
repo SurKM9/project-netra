@@ -216,3 +216,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Netra additions ---
+# nuScenes dataset: never commit the data itself, keep the README
+data/*
+!data/README.md
+
+# C++/CUDA build artifacts
+build/
+*.o
+*.so
+
+# TensorRT engines (GPU-specific, rebuildable, can be large)
+*.engine
+*.plan
+
+# ONNX models (rebuildable from PyTorch)
+*.onnx
